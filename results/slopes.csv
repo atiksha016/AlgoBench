@@ -1,0 +1,13 @@
+input_type,algorithm,growth_exponent
+random,insertion,1.72
+random,merge,0.8
+random,quick,0.99
+random,std::sort,0.92
+sorted,insertion,0.98
+sorted,merge,0.99
+sorted,quick,1.11
+sorted,std::sort,0.96
+reversed,insertion,1.97
+reversed,merge,1.0
+reversed,quick,1.12
+reversed,std::sort,0.96
